@@ -1,0 +1,24 @@
+# CloudMigrate - Single File Implementation Requirements
+# Minimal dependencies for Streamlit Cloud deployment
+
+# Core Framework
+streamlit>=1.28.0
+
+# Database Drivers (install only what you need)
+pymysql>=1.1.0              # For MySQL connections
+psycopg2-binary>=2.9.9      # For PostgreSQL connections
+pyodbc>=5.0.0               # For SQL Server connections (requires ODBC driver)
+cx_Oracle>=8.3.0            # For Oracle connections (requires Oracle client)
+
+# AI/ML
+anthropic>=0.7.0            # Claude API for AI features
+
+# Security & Encryption
+cryptography>=41.0.0        # AES-256 encryption for credentials
+
+# Optional: Data Analysis (if you need data migration features)
+pandas>=2.1.0
+numpy>=1.24.0
+
+# Optional: Visualization
+plotly>=5.17.0
